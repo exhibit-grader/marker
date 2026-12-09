@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/marker-wordmark.png" alt="Marker by Exhibit Grader" width="260">
+<img src="assets/marker-wordmark.png" alt="Marker" width="260">
 
-**Lift cancellations, postmarks and stamps out of your scans with one click.**
+**by Exhibit Grader**
 
 Marker keeps each cut-out tied to the piece it came from, learns from every one, and eventually identifies your pieces for you. Your images stay on your computer.
 
@@ -38,17 +38,16 @@ This repository only holds the downloads. Marker is not open source; it is licen
 
 <table>
   <tr>
-    <td align="center" valign="bottom" width="260">
+    <td align="center" valign="top" width="260">
       <a href="https://marker.exhibitgrader.com"><img src="assets/marker-icon.png" alt="Marker" height="120"></a>
       <br><b>Marker</b>
-      <br><sub>Lift cancellations, postmarks and stamps out of your scans with one click.</sub>
     </td>
-    <td align="center" valign="bottom" width="260">
+    <td align="center" valign="top" width="260">
       <a href="https://exhibitgrader.com"><img src="assets/exhibit-grader.png" alt="Exhibit Grader" height="120"></a>
       <br><b>Exhibit Grader</b>
       <br><sub>Take it to the next level</sub>
     </td>
-    <td align="center" valign="bottom" width="260">
+    <td align="center" valign="top" width="260">
       <a href="https://stamp.show">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/stamp-show-dark.png">
