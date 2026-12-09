@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/marker-icon.png" alt="Marker" width="110">
-<br>
 <img src="assets/marker-wordmark.png" alt="Marker by Exhibit Grader" width="260">
 
 **Lift cancellations, postmarks and stamps out of your scans with one click.**
